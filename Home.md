@@ -1,6 +1,6 @@
 ## How to add new service
 
-If you use services with OAuth2, don't forget to register your application and get client_id for it. Use "http://localhost:3359/get_token" as redirect url.
+If you use services with OAuth2, don't forget to register your application and get client_id for it. Use "http://localhost:3359/get_token" as redirect url. 3359 is the default port, you can use any port number you want, but don't forget save it on 'Connection settings' window, 'OAuth setting' tab.
 
 All service clients are located in service_clients folder, and derived from ServiceClient class. You can check, for example, DropboxClient class.
 
