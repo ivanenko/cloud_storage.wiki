@@ -2,13 +2,19 @@ Every service can provide specific and unique commands. You can run this command
 
 ## Dropbox
 You can download files from internet directly to your dropbox folders. Run this command:
-```download FILE_URL [new_file_name]```
+```
+download FILE_URL [new_file_name]
+```
 new_file_name is the optional parameter, it allows you to rename downloaded file.
 
 You can download zipped folder from your dropbox:
-```zip SOURCE_PATH DESTINATION_ZIP```
+```
+zip SOURCE_PATH DESTINATION_ZIP
+```
 or you can navigate to desired folder, and run command:
-```zip DESTINATION_ZIP```
+```
+zip DESTINATION_ZIP
+```
 this will download your current dropbox folder to the destination zip file
 
 ## Google Drive
@@ -16,5 +22,7 @@ You can export google documents to the desired format on your local disk. Select
 
 ## Yandex Disk
 You can download files from internet directly to your Yandex Disk. Run this command:
-```download FILE_URL [new_file_name]```
+```
+download FILE_URL [new_file_name]
+```
 new_file_name is the optional parameter, it allows you to rename downloaded file.
